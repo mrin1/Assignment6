@@ -1,9 +1,7 @@
 "use client";
 
-import React from "react";
 import { useForm } from "react-hook-form";
 import { useRouter } from "next/navigation";
-import * as yup from "yup";
 import { yupResolver } from "@hookform/resolvers/yup";
 import { ShoppingBag, Lock, Mail } from "lucide-react";
 

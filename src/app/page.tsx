@@ -15,14 +15,12 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-[#0f172a] text-slate-200 overflow-x-hidden relative">
       
-      {/* 1. ANIMATED BACKGROUND BLOBS */}
       <div className="fixed inset-0 overflow-hidden -z-10">
         <div className="absolute top-[-10%] left-[-10%] w-[500px] h-[500px] bg-blue-600/30 rounded-full blur-[120px] animate-pulse" />
         <div className="absolute bottom-[10%] right-[-5%] w-[400px] h-[400px] bg-purple-600/20 rounded-full blur-[100px]" />
         <div className="absolute top-[40%] left-[30%] w-[300px] h-[300px] bg-pink-600/10 rounded-full blur-[80px]" />
       </div>
 
-      {/* 2. FLOATING GLASS NAVBAR */}
       <nav className="fixed top-6 left-1/2 -translate-x-1/2 w-[90%] max-w-5xl z-50">
         <div className="bg-white/5 backdrop-blur-xl border border-white/10 shadow-2xl rounded-3xl px-8 py-4 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2 group">
@@ -51,8 +49,6 @@ export default function Home() {
           </div>
         </div>
       </nav>
-
-      {/* 3. HERO SECTION */}
       <main className="relative pt-48 pb-24 px-6">
         <div className="max-w-5xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 mb-8 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs font-bold uppercase tracking-widest backdrop-blur-md">
@@ -77,7 +73,6 @@ export default function Home() {
           </div>
         </div>
 
-        {/* 4. UNIQUE GLASS CARDS */}
         <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 mt-32">
           <FeatureItem 
             color="blue"
@@ -100,7 +95,6 @@ export default function Home() {
         </div>
       </main>
 
-      {/* 5. UNIQUE DARK GLASS FOOTER */}
       <footer className="relative z-10 px-6 pb-12 mt-20">
         <div className="max-w-6xl mx-auto bg-white/5 backdrop-blur-2xl border border-white/10 rounded-[3rem] p-12 overflow-hidden">
           <div className="absolute top-0 right-0 w-64 h-64 bg-blue-500/10 blur-[80px] -z-10" />
@@ -166,7 +160,6 @@ export default function Home() {
   );
 }
 
-// Sub-component for clean code
 function FeatureItem({ icon, title, desc, color }: { icon: React.ReactNode, title: string, desc: string, color: 'blue' | 'purple' | 'pink' }) {
   const shadowColor = {
     blue: 'shadow-blue-500/10 border-blue-500/20',
